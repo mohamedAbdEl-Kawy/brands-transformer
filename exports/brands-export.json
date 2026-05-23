@@ -1,0 +1,172 @@
+[
+  {
+    "_id": "66069ff93007b006635c0245",
+    "brandName": "Ward, Hand and Ortiz",
+    "headquarters": "Jastside",
+    "numberOfLocations": 2132,
+    "yearFounded": 1970
+  },
+  {
+    "_id": "66069ff93007b006635c0246",
+    "brandName": "Ergonomic Frozen Bacon",
+    "yearFounded": 1600,
+    "headquarters": "Gavinstead",
+    "numberOfLocations": 1
+  },
+  {
+    "_id": "66069ff93007b006635c0247",
+    "brandName": "Breitenberg, Greenholt and Ledner",
+    "yearFounded": 1982,
+    "headquarters": "Fort Lenna",
+    "numberOfLocations": 1000
+  },
+  {
+    "_id": "66069ff93007b006635c0248",
+    "brandName": "Modern Granite Fish",
+    "yearFounded": 1970,
+    "headquarters": "Kundebury",
+    "numberOfLocations": 1
+  },
+  {
+    "_id": "66069ff93007b006635c0249",
+    "brandName": "Gorgeous Granite Pizza",
+    "headquarters": "Jonesborough",
+    "numberOfLocations": 1,
+    "yearFounded": 1980
+  },
+  {
+    "_id": "66069ff93007b006635c024a",
+    "brandName": "Oriental Plastic Pants",
+    "yearFounded": 1970,
+    "headquarters": "Wardfort",
+    "numberOfLocations": 1
+  },
+  {
+    "_id": "66069ff93007b006635c024b",
+    "brandName": "Refined Granite Towels",
+    "yearFounded": 1600,
+    "headquarters": "Lemkeland",
+    "numberOfLocations": 1
+  },
+  {
+    "_id": "66069ff93007b006635c024c",
+    "brandName": "Corkery Inc",
+    "yearFounded": 1935,
+    "numberOfLocations": 9200,
+    "headquarters": "DuBuqueburgh"
+  },
+  {
+    "_id": "66069ff93007b006635c024d",
+    "yearFounded": 1600,
+    "headquarters": "West Mylesboro",
+    "numberOfLocations": 1,
+    "brandName": "Licensed Concrete Tuna"
+  },
+  {
+    "_id": "66069ff93007b006635c024e",
+    "brandName": "Generic Cotton Pizza",
+    "yearFounded": 1600,
+    "headquarters": "North Ralphport",
+    "numberOfLocations": 1
+  },
+  {
+    "_id": "6a10fa8e15785a46289e96bd",
+    "brandName": "Upton and Sons",
+    "yearFounded": 1966,
+    "headquarters": "Port Montanaport",
+    "numberOfLocations": 6485,
+    "createdAt": "2026-05-23T00:53:34.556Z",
+    "updatedAt": "2026-05-23T00:53:34.556Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a10fa8e15785a46289e96be",
+    "brandName": "Keeling LLC",
+    "yearFounded": 1648,
+    "headquarters": "Greenholtmouth",
+    "numberOfLocations": 8083,
+    "createdAt": "2026-05-23T00:53:34.564Z",
+    "updatedAt": "2026-05-23T00:53:34.564Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a10fa8e15785a46289e96bf",
+    "brandName": "Bogan Group",
+    "yearFounded": 1919,
+    "headquarters": "Vandervortfort",
+    "numberOfLocations": 809,
+    "createdAt": "2026-05-23T00:53:34.566Z",
+    "updatedAt": "2026-05-23T00:53:34.566Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a10fa8e15785a46289e96c0",
+    "brandName": "Becker - Schulist",
+    "yearFounded": 1874,
+    "headquarters": "Joanyworth",
+    "numberOfLocations": 431,
+    "createdAt": "2026-05-23T00:53:34.568Z",
+    "updatedAt": "2026-05-23T00:53:34.568Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a10fa8e15785a46289e96c1",
+    "brandName": "Kilback-Schumm, Batz and Dicki",
+    "yearFounded": 1890,
+    "headquarters": "Alfredshire",
+    "numberOfLocations": 2586,
+    "createdAt": "2026-05-23T00:53:34.570Z",
+    "updatedAt": "2026-05-23T00:53:34.570Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a10fa8e15785a46289e96c2",
+    "brandName": "Hackett, Heidenreich and Rosenbaum",
+    "yearFounded": 1746,
+    "headquarters": "Chasityfurt",
+    "numberOfLocations": 6146,
+    "createdAt": "2026-05-23T00:53:34.572Z",
+    "updatedAt": "2026-05-23T00:53:34.572Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a10fa8e15785a46289e96c3",
+    "brandName": "Jones, Bailey and Treutel",
+    "yearFounded": 1989,
+    "headquarters": "South Aaliyahfort",
+    "numberOfLocations": 2723,
+    "createdAt": "2026-05-23T00:53:34.574Z",
+    "updatedAt": "2026-05-23T00:53:34.574Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a10fa8e15785a46289e96c4",
+    "brandName": "Cassin, Crooks and Gutmann",
+    "yearFounded": 1685,
+    "headquarters": "Schaeferton",
+    "numberOfLocations": 6757,
+    "createdAt": "2026-05-23T00:53:34.576Z",
+    "updatedAt": "2026-05-23T00:53:34.576Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a10fa8e15785a46289e96c5",
+    "brandName": "Gusikowski, Blick and Hilll-Paucek",
+    "yearFounded": 1646,
+    "headquarters": "New Josianne",
+    "numberOfLocations": 7848,
+    "createdAt": "2026-05-23T00:53:34.577Z",
+    "updatedAt": "2026-05-23T00:53:34.577Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a10fa8e15785a46289e96c6",
+    "brandName": "Watsica - Emmerich",
+    "yearFounded": 1777,
+    "headquarters": "Mableport",
+    "numberOfLocations": 3682,
+    "createdAt": "2026-05-23T00:53:34.579Z",
+    "updatedAt": "2026-05-23T00:53:34.579Z",
+    "__v": 0
+  }
+]

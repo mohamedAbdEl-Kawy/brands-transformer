@@ -1,0 +1,37 @@
+{
+  "name": "brands-transformer",
+  "version": "1.0.0",
+  "description": "MongoDB Brands Data Transformation and Seeding Project using TypeScript and Mongoose",
+  "main": "dist/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "dev": "ts-node src/index.ts",
+    "transform": "ts-node src/scripts/transformBrands.ts",
+    "seed": "ts-node src/scripts/seedBrands.ts",
+    "export": "ts-node src/scripts/exportBrands.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mongodb",
+    "mongoose",
+    "typescript",
+    "faker",
+    "exceljs",
+    "data-transformation",
+    "seeding"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@faker-js/faker": "^10.4.0",
+    "dotenv": "^17.4.2",
+    "exceljs": "^4.4.0",
+    "mongoose": "^9.6.2"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  }
+}
